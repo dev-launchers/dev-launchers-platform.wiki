@@ -1,4 +1,4 @@
-## Project Scope
+## Scope
 
 This repository contains the code for all of the front end dev launchers applications. This includes:
 * [IdeaSpace](https://github.com/dev-launchers/dev-launchers-platform/wiki/IdeaSpace)
@@ -7,7 +7,7 @@ This repository contains the code for all of the front end dev launchers applica
 * [User Profile](https://github.com/dev-launchers/dev-launchers-platform/wiki/User-Profile)
 * [Legacy Website](https://github.com/dev-launchers/dev-launchers-platform/wiki/Legacy-Website-App)
 
-## Project Organization
+## Organization
 
 * All routing and links are handled with NextJS
 * All projects export their relevant components from the /pages and /components directories
