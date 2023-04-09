@@ -30,7 +30,9 @@ You will need to import the component like so:
 Then you could access different atoms like so:
 
 `<atoms.Box alignItems='center' justifyContent='space-between' width='100%'>
+
 {/* inner content for the box would go here */}
+
 </atoms.Box>`
 
 ## Development Processes
