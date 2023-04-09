@@ -42,10 +42,10 @@ Then you could access different atoms like so:
 
 _A comprehensive guide may be found [here](https://devlaunchers.org/c/2023/03/21/contributing-to-our-monorepo-a-branching-and-pr-guide-for-devs/)_
 
-* There are two branches shared between all teams: `staging` and `release`
-  * `staging` will deploy to staging - https://staging.devlaunchers.org
+* There are two branches shared between all teams: `master` (staging) and `release`
+  * `master` (staging) will deploy to staging - https://staging.devlaunchers.org
   * `release` will deploy to production - https://devlaunchers.org
-* All development teams should keep their own development branch and rebase off of the staging branch often
+* All development teams should keep their own development branch and rebase off of the `master`/staging branch often
   * The branch should be named like so: `development/<team name>`
 * For individual contributions to the platform:
   * Every developer should create a new branch based off their team's development branch
