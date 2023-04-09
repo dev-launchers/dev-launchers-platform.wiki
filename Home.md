@@ -1,8 +1,3 @@
-## Dev Launchers Monorepo
-
-* Collection of coding contributions across all teams at Dev Launchers
-* All routing and links are handled with NextJS
-
 ## Project Scope
 
 This repository contains the code for all of the front end dev launchers applications. This includes:
@@ -14,6 +9,7 @@ This repository contains the code for all of the front end dev launchers applica
 
 ## Project Organization
 
+* All routing and links are handled with NextJS
 * All projects export their relevant components from the /pages and /components directories
 * The components within the /pages directories include the app root, and page wrappers with minimal code
 * The app root should import the project theme and user data context
