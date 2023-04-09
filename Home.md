@@ -49,4 +49,4 @@ _A comprehensive guide may be found [here](https://devlaunchers.org/c/2023/03/21
 * For individual contributions to the platform, a developer should create a new branch which references the scope of work in its name based off their team's development branch
 * When the individual contribution has been implemented and tested locally, the developer should make a pull request to their team's development branch
 
-![image](https://user-images.githubusercontent.com/43216378/230750123-738c9fae-ba0c-405a-bad3-6e8bca759ae4.png)
+![image](https://user-images.githubusercontent.com/43216378/230775975-0c153a10-ae28-4e21-90a2-58dfb9c5914d.png)
