@@ -6,7 +6,7 @@
 # Project Scope
 
 This repository contains the code for all of the front end dev launchers applications. This includes:
-* IdeaSpace
+* [IdeaSpace](https://github.com/dev-launchers/dev-launchers-platform/wiki/IdeaSpace)
 * Dev-Recruiters
 * Shared components
 * User Profile
@@ -21,19 +21,13 @@ This repository contains the code for all of the front end dev launchers applica
 * Modules refers to one-off components, such as a section of a page that contains stateful data specific to that page
 * Common components refers to components which are used on multiple pages or referenced from multiple places within the same page
 
-# Projects:
+# Projects
 
 ## Shared Components
 
 Shared components is a TypeScript library used throughout the application. 
 
 To view the current storybook, you can visit: https://storybook.devlaunchers.org
-
-## IdeaSpace
-
-A ReactJS application with a dependency on the shared components library.
-
-IdeaSpace uses client side rendering. This makes it irregular within the Dev Launchers project since other applications use server side rendering.
 
 ## Dev-Recruiters
 
