@@ -1,6 +1,6 @@
 ## Scope
 
-This repository contains the code for all of the front end dev launchers applications. This includes:
+This repository contains the code for all of the front end Dev Launchers applications. This includes:
 * [IdeaSpace](https://github.com/dev-launchers/dev-launchers-platform/wiki/IdeaSpace)
 * [Dev-Recruiters](https://github.com/dev-launchers/dev-launchers-platform/wiki/Dev-Recruiters)
 * [Shared Components Library](https://github.com/dev-launchers/dev-launchers-platform/wiki/Shared-Components-Library)
