@@ -1,0 +1,1 @@
+Contains lots of historic code that may be duplicate, redundant, or no longer used. However, much of this code is critical for public facing pages on the website so one should tread lightly before removing code, although that is a desired result to remove code from this project.
