@@ -10,12 +10,12 @@ This repository contains the code for all of the front end Dev Launchers applica
 ## Organization
 
 * All routing and links are handled with NextJS
-* All projects export their relevant components from the /pages and /components directories
-* The components within the /pages directories include the app root, and page wrappers with minimal code
+* All projects export their relevant components from the `/pages` and `/components` directories
+* The components within the `/pages` directories include the app root, and page wrappers with minimal code
 * The app root should import the project theme and user data context
-* The components within the /components directory should be broken into two categories: 1) modules and 2) common
-* Modules refers to one-off components, such as a section of a page that contains stateful data specific to that page
-* Common components refers to components which are used on multiple pages or referenced from multiple places within the same page
+* The components within the `/components` directory should be broken into two categories: 1) modules and 2) common
+* Components housed in `/modules` are "one-offs", such as a section of a page that contains stateful data specific to that page
+* Components in `/common` are used on multiple pages or referenced from multiple places within the same page
 
 ## Using Shared Components
 
