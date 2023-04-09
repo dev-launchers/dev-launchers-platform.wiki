@@ -7,7 +7,7 @@
 
 This repository contains the code for all of the front end dev launchers applications. This includes:
 * [IdeaSpace](https://github.com/dev-launchers/dev-launchers-platform/wiki/IdeaSpace)
-* Dev-Recruiters
+* [Dev-Recruiters](https://github.com/dev-launchers/dev-launchers-platform/wiki/Dev-Recruiters)
 * Shared components
 * User Profile
 * A "website" application which supports various pages on the website that are not under active development
@@ -20,28 +20,6 @@ This repository contains the code for all of the front end dev launchers applica
 * The components within the /components directory should be broken into two categories: 1) modules and 2) common
 * Modules refers to one-off components, such as a section of a page that contains stateful data specific to that page
 * Common components refers to components which are used on multiple pages or referenced from multiple places within the same page
-
-# Projects
-
-## Shared Components
-
-Shared components is a TypeScript library used throughout the application. 
-
-To view the current storybook, you can visit: https://storybook.devlaunchers.org
-
-## Dev-Recruiters
-
-A ReactJS application with a dependency on the shared components library.
-
-Many of the components are written in Typescript.
-
-## User Profile
-
-A collection of resources made by User Profile team.
-
-## Website
-
-Contains lots of historic code that may be duplicate, redundant, or no longer used. 
 
 # Development Processes
 
