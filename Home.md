@@ -21,6 +21,18 @@ This repository contains the code for all of the front end dev launchers applica
 * Modules refers to one-off components, such as a section of a page that contains stateful data specific to that page
 * Common components refers to components which are used on multiple pages or referenced from multiple places within the same page
 
+## Using the shared components library
+
+You will need to import the component like so:
+
+`import { atoms } from '@devlaunchers/components/src/components';`
+
+Then you could access different atoms like so:
+
+`<atoms.Box alignItems='center' justifyContent='space-between' width='100%'>
+{/* inner content for the box would go here */}
+</atoms.Box>`
+
 ## Development Processes
 
 ### Agile Framework
