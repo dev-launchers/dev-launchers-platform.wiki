@@ -1,9 +1,9 @@
-# Dev Launchers Monorepo
+## Dev Launchers Monorepo
 
 * Collection of coding contributions across all teams at Dev Launchers
 * All routing and links are handled with NextJS
 
-# Project Scope
+## Project Scope
 
 This repository contains the code for all of the front end dev launchers applications. This includes:
 * [IdeaSpace](https://github.com/dev-launchers/dev-launchers-platform/wiki/IdeaSpace)
@@ -12,7 +12,7 @@ This repository contains the code for all of the front end dev launchers applica
 * User Profile
 * A "website" application which supports various pages on the website that are not under active development
 
-# Project Organization
+## Project Organization
 
 * All projects export their relevant components from the /pages and /components directories
 * The components within the /pages directories include the app root, and page wrappers with minimal code
@@ -21,14 +21,14 @@ This repository contains the code for all of the front end dev launchers applica
 * Modules refers to one-off components, such as a section of a page that contains stateful data specific to that page
 * Common components refers to components which are used on multiple pages or referenced from multiple places within the same page
 
-# Development Processes
+## Development Processes
 
-## Agile Framework
+### Agile Framework
 
 * All contributions to the repository are based on development tickets created by each team's product experts
 * Developers are assigned or pick up these tasks voluntarily to achieve a specific result for the organization by contributing to this repository
 
-## Development Branches
+### Development Branches
 
 _A comprehensive guide may be found [here](https://devlaunchers.org/c/2023/03/21/contributing-to-our-monorepo-a-branching-and-pr-guide-for-devs/)_
 
