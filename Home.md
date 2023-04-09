@@ -9,7 +9,7 @@ This repository contains the code for all of the front end Dev Launchers applica
 
 ## Organization
 
-* All routing and links are handled with NextJS
+* All routing and links are handled with [NextJS](https://nextjs.org/)
 * All projects export their relevant components from the `/pages` and `/components` directories
 * The components within the `/pages` directories include the app root, and page wrappers with minimal code
 * The app root should import the project theme and user data context
