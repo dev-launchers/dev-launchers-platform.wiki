@@ -19,6 +19,8 @@ This repository contains the code for all of the front end Dev Launchers applica
 
 ## Using Shared Components
 
+To view the existing portfolio of components, [click here](https://storybook.devlaunchers.org/?path=/docs/docs-iconography--page)!
+
 You will need to import the component like so:
 
 `import { atoms } from '@devlaunchers/components/src/components';`
