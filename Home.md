@@ -8,9 +8,9 @@
 This repository contains the code for all of the front end dev launchers applications. This includes:
 * [IdeaSpace](https://github.com/dev-launchers/dev-launchers-platform/wiki/IdeaSpace)
 * [Dev-Recruiters](https://github.com/dev-launchers/dev-launchers-platform/wiki/Dev-Recruiters)
-* Shared components
-* User Profile
-* A "website" application which supports various pages on the website that are not under active development
+* [Shared Components Library](https://github.com/dev-launchers/dev-launchers-platform/wiki/Shared-Components-Library)
+* [User Profile](https://github.com/dev-launchers/dev-launchers-platform/wiki/User-Profile)
+* [Legacy Website](https://github.com/dev-launchers/dev-launchers-platform/wiki/Legacy-Website-App)
 
 ## Project Organization
 
