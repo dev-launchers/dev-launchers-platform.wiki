@@ -54,4 +54,4 @@ _A comprehensive guide may be found [here](https://devlaunchers.org/c/2023/03/21
   * The branch should be named like so: `<github username>/<issue>`
 * When the individual contribution has been implemented and tested locally, the developer should make a pull request to their team's development branch
 
-![image](https://user-images.githubusercontent.com/43216378/232308300-2389a0e1-ca9c-4a39-8139-db234eeb421f.png)
+![image](https://user-images.githubusercontent.com/43216378/232308437-a462f153-6ba0-4110-9b92-5568d21bb2d0.png)
