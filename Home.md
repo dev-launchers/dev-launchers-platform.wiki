@@ -52,6 +52,7 @@ _A comprehensive guide may be found [here](https://devlaunchers.org/c/2023/03/21
 * For individual contributions to the platform:
   * Every developer should create a new branch based off their team's development branch
   * The branch should be named like so: `<github username>/<issue>`
-* When the individual contribution has been implemented and tested locally, the developer should make a pull request to their team's development branch
+* When the individual contribution has been implemented and tested locally, the developer should make a pull request to their team's development branch.
+  * Before merging, at least one "code owner" should approve the request
 
 ![image](https://user-images.githubusercontent.com/43216378/232308437-a462f153-6ba0-4110-9b92-5568d21bb2d0.png)
