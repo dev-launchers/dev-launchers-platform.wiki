@@ -1,3 +1,5 @@
+## Getting started
+
 ## Scope
 
 This repository contains the code for all of the front end Dev Launchers applications. This includes:
@@ -45,14 +47,18 @@ Then you could access different atoms like so:
 _A comprehensive guide may be found [here](https://devlaunchers.org/c/2023/03/21/contributing-to-our-monorepo-a-branching-and-pr-guide-for-devs/)_
 
 * There are two branches shared between all teams: `master` (staging) and `release`
-  * `master` (staging) will deploy to staging - https://staging.devlaunchers.org
+  * `master`  will deploy to a universal staging environment - https://staging.devlaunchers.org
   * `release` will deploy to production - https://devlaunchers.org
-* All development teams should keep their own development branch and rebase off of the `master`/staging branch often
-  * The branch should be named like so: `development/<team name>`
+* All ***tech leads*** should keep their own development branch and rebase off of the `master`/staging branch often
+  * The branch should be named like so: `development/<teamName>`
 * For individual contributions to the platform:
   * Every developer should create a new branch based off their team's development branch
-  * The branch should be named like so: `<github username>/<issue>`
+  * The branch should be named like so: `<githubUsername>/<issue>`
 * When the individual contribution has been implemented and tested locally, the developer should make a pull request to their team's development branch
   * Before merging, at least one "code owner" should approve the request
+ * After each sprint All ***tech leads*** should merge `development/<teamName>` to `staging/<teamName>`
+	 * This will trigger a deployment to a staging environment made specifically to the team
+	 * contents of `staging/<teamName>` will be deployed to https://teamName.devlaunchers.org
+	 * If your team wants to do A/B testing they can merge to `staging/<teamName>1` for the A test and `staging/<teamName>2` for the B one, changes will be deployed to https://teamName1.devlaunchers.org and https://teamName2.devlaunchers.org accordingly!
 
-![image](https://user-images.githubusercontent.com/43216378/232308437-a462f153-6ba0-4110-9b92-5568d21bb2d0.png)
+![image](https://github.com/dev-launchers/dev-launchers-platform/assets/27841994/4a2922bf-87f7-42d7-9920-47dd76f0abee)
