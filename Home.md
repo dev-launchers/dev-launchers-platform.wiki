@@ -61,4 +61,4 @@ _A comprehensive guide may be found [here](https://devlaunchers.org/c/2023/03/21
 	 * contents of `staging/<teamName>` will be deployed to https://teamName.devlaunchers.org
 	 * If your team wants to do A/B testing they can merge to `staging/<teamName>1` for the A test and `staging/<teamName>2` for the B one, changes will be deployed to https://teamName1.devlaunchers.org and https://teamName2.devlaunchers.org accordingly!
 
-![image](https://github.com/dev-launchers/dev-launchers-platform/assets/27841994/4a2922bf-87f7-42d7-9920-47dd76f0abee)
+![image](https://github.com/dev-launchers/dev-launchers-platform/assets/27841994/0b1772db-90db-483d-8963-b8ead58f125b)
