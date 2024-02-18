@@ -115,7 +115,7 @@ _Your repo already contains tokens, do you want to pull these now?_
 Click Yes and...
 
 CONGRATULATIONS! You now have linked your Tokens Studio Plugin with the single source of tokens everyone uses in the organization.
-a step that will surely be appreciated by developers trying to implement your amazing styles :rocket: 
+a step that will surely be appreciated by developers trying to implement your amazing designs :rocket: 
 
 #### As a Developer
 WIP
