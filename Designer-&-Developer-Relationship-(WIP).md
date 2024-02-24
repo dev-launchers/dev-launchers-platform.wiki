@@ -13,7 +13,7 @@ if you asked these questions or you are new to the organization as a developer o
 In this article post I'll try to answer these questions from a developer point of view but first we need to know how the teams are structured.
 
 # Actors
-Starting with actors you might be wondering what's there to this section other than Developers and Designers but then you'd be generalizing a little because we have two type of teams:
+Starting with actors, you might be wondering what's there to this section other than Developers and Designers but then you'd be generalizing a little because DevLaunchers is big enough to have two type of teams:
 
  1. Platform Governance teams (consistency/standard creators, internal audience focused)
  2. Platform Products teams (platforms/apps creators, external audience focused)
@@ -30,7 +30,7 @@ This team is all about creating a stable, well-defined framework for other teams
 > Basically a team that creates standards and develop shared functionalities.
 
 ### **Universal Design Team** 
-for example is a team of this category/type that helps internal teams by designing/documenting/improve shared UI components for **Platform Product** teams to eventually be use to design full fledged pages with consistency and a feel of DevLaunchers ethos.
+is an Example of a team in this category/type that helps internal teams by designing/documenting/improve shared UI components for **Platform Product** teams to eventually be incorporated in their full fledged pages design with consistency and a feel of DevLaunchers ethos.
 More about the team can be found [here](https://devlaunchers.org/projects/universal-design)
 ### **Platform Enablement Team**
 Another team in this category that is focused on maximizing the development experience (DX) and manages the implementation of the shared UI components designed by Universal Design Team while documentation each variant and how,where,why a component should be used **code wise** to ensure **Platform Product** developers can implement pages designed by their teams with these building blocks/components.
@@ -88,7 +88,9 @@ Design Tokens are stored in [JSON file on Github](https://github.com/dev-launche
 
 ### How to use
 To use the tokens you need to install [Tokens Studio plugin](https://docs.tokens.studio/getting-started#installing-the-plugin)  on Figma, this step is also mandatory for developers in [Figma dev-mode](https://docs.tokens.studio/dev-mode) to inspect applied tokens to the selected layer.
-#### As a Designer
+
+<details>
+<summary>As a Designer</summary>
 If you launch the plugin for the very first time, you won't have any tokens defined just yet. Click on `New empty file` to get started.
 
 ![image](https://github.com/dev-launchers/dev-launchers-platform/assets/27841994/5c268587-b9ad-4696-ac07-0fd25b8ebedd)
@@ -117,8 +119,30 @@ Click Yes and...
 CONGRATULATIONS! You now have linked your Tokens Studio Plugin with the single source of tokens everyone uses in the organization.
 a step that will surely be appreciated by developers trying to implement your amazing designs :rocket: 
 
-#### As a Developer
+
+Now all you have to do is follow these two fundemental rules 
+
+- Don't use Figma UI to style your elements and only use Figma-tokens widget
+- When using a component from the Figma library make sure to read its [usage documentation](https://www.figma.com/file/rvdnSOeHdjODE0U7xdNTR9/DL-Universal-Design-System-(NEW)?type=design&node-id=8-4201&mode=design)
+
+
+</details>
+
+---
+
+<details>
+
+<summary>As a Developer</summary>
+
+The designer will be giving you a link to a page designed fully using tokens studio plugin with the tokens located in [the orgs monorepo](https://github.com/dev-launchers/dev-launchers-platform/blob/master/packages/tailwind-constructor/tokens.json).
+
+That file strictly follows a schema provided by the maintainers of the plugin but it doesn't make sense for developers to use a json file to style the apps so instead Platform Enablement team built a transformer package that takes the json tokens file and spits out a tailwind compatible version of it!
+
+Let's backtrack a little and see how we can inspect a designed page and know what tokens were applied to its layers/nodes in order for us to implement it:
+
 WIP
+</details>
+
 ## Library of designed components
 Every team in DevLaunchers has access to a library of designed component that follow the best practices of accessibility and use the design tokens that define DevLaunchers brand
 
