@@ -125,10 +125,8 @@ Now all you have to do is follow these two fundemental rules
 - Don't use Figma UI to style your elements and only use Figma-tokens widget
 - When using a component from the Figma library make sure to read its [usage documentation](https://www.figma.com/file/rvdnSOeHdjODE0U7xdNTR9/DL-Universal-Design-System-(NEW)?type=design&node-id=8-4201&mode=design)
 
-
-</details>
-
 ---
+</details>
 
 <details>
 
