@@ -152,7 +152,7 @@ The layer here has `sizing: "Size.32";` token applied which is `size-32` in tail
 </details>
 
 ## Library of designed components
-Every team in DevLaunchers has access to a library of designed components that follow the best practices of accessibility and use the design tokens that define DevLaunchers brand
+Every team in DevLaunchers has access to a library of designed components that follow the best practices of accessibility with the design tokens we talked about above being applied to them.
 
 
 ### Why
