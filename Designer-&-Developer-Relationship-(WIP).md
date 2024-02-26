@@ -74,7 +74,7 @@ I'll be explaining these two in bold and how to use them whether you're a design
 Design tokens are name and value pairings that represent small, repeatable design decisions. A token can be a color, font style, unit of white space, or even a motion animation designed for a specific need.
 
 For example, instead of choosing one of many shades of green for an icon, we can apply a design token that is consistent with all similar usages across our products: `color.icon.success`.
-Our Design Tokens are 
+
 ### Why
 -   Features like global theming (dark mode), responsive design, and user customization are possible with tokens.
 -   Design tokens simplify the design and development by streamlining decision making and handover between crafts.
