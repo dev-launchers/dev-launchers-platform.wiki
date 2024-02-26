@@ -138,7 +138,17 @@ That file strictly follows a schema provided by the maintainers of the plugin bu
 
 Let's backtrack a little and see how we can inspect a designed page and know what tokens were applied to its layers/nodes in order for us to implement it:
 
-WIP
+- Follow [this guide](https://docs.tokens.studio/dev-mode)
+- Click on the layer you want the tokens applied to
+- Use them in your code as tailwind classes
+
+Example:
+![Example](https://github.com/dev-launchers/dev-launchers-platform/assets/27841994/df4b187a-858c-48d8-99aa-6391e61162e8)
+The layer here has `sizing: "Size.32";` token applied which is `size-32` in tailwind
+
+`<div className='size-32' />`
+
+> Platform Enablement team is working towards solidifying the experience by generating tailwind classes right within Figma, keep an eye on this issue [insert issue here]!
 </details>
 
 ## Library of designed components
