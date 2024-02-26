@@ -152,8 +152,68 @@ The layer here has `sizing: "Size.32";` token applied which is `size-32` in tail
 </details>
 
 ## Library of designed components
-Every team in DevLaunchers has access to a library of designed component that follow the best practices of accessibility and use the design tokens that define DevLaunchers brand
+Every team in DevLaunchers has access to a library of designed components that follow the best practices of accessibility and use the design tokens that define DevLaunchers brand
 
 
+### Why
+
+Increased Efficiency and Speed:
+
+* **Reusability**: Components can be used and reused across various designs, eliminating the need to recreate them from scratch each time. This saves designers significant time and effort, allowing them to focus on more complex design aspects.
+* **Rapid Prototyping**: By having readily available components, designers can quickly build out prototypes and mockups, accelerating the design process.
+
+Enhanced Consistency and Quality:
+
+* **Centralized Source of Truth**: A component library acts as a single source for design elements, ensuring everyone on the team uses the latest and consistent versions. This leads to a more unified and visually appealing final product.
+* **Reduced Errors**: Updates made to a single component automatically propagate throughout all instances, minimizing the risk of inconsistencies and errors across designs.
+
+Improved Collaboration and Communication:
+
+* **Shared Design Language**: A well-defined component library establishes a shared design language, fostering better communication and understanding between designers and other stakeholders.
+* **Streamlined Collaboration**: Team members can work collaboratively on designs, knowing they are using the same components and adhering to established design guidelines.
+
+### Where
+Components are firstly designed on Figma by Universal Design Team and get added to an internal Figma library [here](https://www.figma.com/file/rvdnSOeHdjODE0U7xdNTR9/DL-Universal-Design-System-(NEW)?type=design&mode=design&t=eFTAg4SN1tiN7Qwb-1),
+Platform Enablement team takes it from there and implement the designed component in React and write usage docs and tests in our [Storybook app](https://storybook.devlaunchers.org/master)
+
+> [Storybook](https://storybook.js.org/) provides a workshop to build/document/test UIs in isolation. It helps develop hard-to-reach states and edge cases without needing to run the whole app, fuss with data, APIs, or business logic.
+
+### How to use
+
+<details>
+
+<summary>As a designer making pages for Platform Product teams</summary>
+You need to be part of Dev Launchers Design Figma team in order to use components in your team designs, if you can't see "Dev Launchers Design" on the left sidebar Teams list section then ask Universal Design team on [discord](https://discord.com/channels/829463953087660083/1083477852042821743) to give you access.
+
+By clicking on "Dev Launchers Design" you'll see list of files within the organization categorized by which team owns them:
+
+1. Click on the category that belongs to your team
+2. Pick the file you want to design a page at
+3. Click on the assets in the top left tabs of the left sidebar 
+4. You'll see a list of libraries, we're interested in "DL Universal Design System"
+5. Unfolding it reveals Atoms, Molecules, Organisms, Templates and Pages categories following [Atomic Design Methodology](https://atomicdesign.bradfrost.com/chapter-2/)
+6. Drag the component you want to the canvas
+7. See its usage guide and accessibility best practices by right clicking on the component in canvas and choosing "Go to main component"
+![image](https://github.com/dev-launchers/dev-launchers-platform/assets/27841994/fa61a785-43c2-4004-a445-66cacb11345a)
+
+</details>
+
+<details>
+
+<summary>As a developer implementing pages from Figma</summary>
+
+Figma components are already implemented in `@devlaunchers/components` package in the monorepo as react components.
+All you have to do is learn how to use them in your app by reading documentation on Storybook, here's the steps:
+
+1. Run a local version of storybook on your machine
+`yarn workspace @devlaunchers/components storybook`
+2. Compile tailwind css file and watch for changes (this process will run forever unless terminated)
+ `yarn workspace @devlaunchers/tailwind dev`
+3. Go to the design file and click on the components used in the page in Figma dev mode
+4. Under dev resources section you'll see a link to the selected component in Storybook
+5. Copy the link and paste it in your browser to see documentation for how to use the same designed component in your react app
+![image](https://github.com/dev-launchers/dev-launchers-platform/assets/27841994/0deed258-aa98-4f6f-86be-391ea4f1b779)
+![image](https://github.com/dev-launchers/dev-launchers-platform/assets/27841994/607beebb-4880-4aec-9538-eaa62518747a)
 
 
+</details>
