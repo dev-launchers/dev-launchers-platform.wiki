@@ -41,6 +41,7 @@ Then you could access different atoms like so:
 
 * All contributions to the repository are based on development tickets created by each team's product experts
 * Developers are assigned or pick up these tasks voluntarily to achieve a specific result for the organization by contributing to this repository
+* All pull requests should be merged after receiving 1 approval from another stakeholder who understands the entire scope of the change being made
 
 ### Development Branches
 
