@@ -63,3 +63,37 @@ _A comprehensive guide may be found [here](https://devlaunchers.org/c/2023/03/21
 	 * If your team wants to do A/B testing they can merge to `staging/<teamName>1` for the A test and `staging/<teamName>2` for the B one, changes will be deployed to https://teamName1.devlaunchers.org and https://teamName2.devlaunchers.org accordingly!
 
 ![image](https://github.com/dev-launchers/dev-launchers-platform/assets/27841994/0b1772db-90db-483d-8963-b8ead58f125b)
+
+### Use enviroment variables
+
+- How to use in staging and development.
+* It is not possible to use the same scenario of enviroment variables in staging and development, so to test a feature is necessary to mock your secret (don't push the secrets to a remote branch).
+
+- How to use in production.
+* Follow the step by step on how to set a variable to use in production:
+
+#### Step 1: Path to storage the secret
+
+- Save the secret inside the repository https://github.com/dev-launchers/k8s-infra.
+- With access to the repository, save the secret at tenants/base/{project_name}/secrets, where {project_name} is the name of the project that will use the secret.
+
+#### Step 2: Encrypting the secret
+
+- {Adding here how to encrypting the secret}
+- Para: Follow the structure shown in this [example](https://github.com/dev-launchers/k8s-infra/blob/main/tenants/base/strapiv4/secrets/nodemailer.yaml) to store the secret. In this example, secrets like user and password are defined under stringData.
+
+#### Step 3: Declaring the secrets
+
+- Declare the secrets in the deployment.yaml file of your Kubernetes project.
+- For example, in the strapiv4 project, you can use the following structure:
+```
+    - name: {ALIAS_NAME to use inside the project}
+      valueFrom:
+        secretKeyRef:
+          name: {name of the secret file as declared in Step 1}
+          key: {name of the specific secret}
+```
+
+#### Step 4: Using the secrets
+
+- Use the following syntax to access environment variables within your project: env('ALIAS_NAME') (where 'ALIAS_NAME' is the name defined in Step 3).
